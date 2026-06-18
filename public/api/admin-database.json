@@ -1,0 +1,175 @@
+{
+  "hospitals": [
+    {
+      "id": 1,
+      "name": "City Care Hospital",
+      "location": "Governorpet, Vijayawada",
+      "status": "Active",
+      "verified": true,
+      "doctors": [
+        {
+          "id": 101,
+          "name": "Dr. Ananya Rao",
+          "department": "Cardiology",
+          "specialization": "Interventional Cardiology",
+          "shift": "Morning",
+          "onCall": true,
+          "credentials": "LICENSE-CRD-4421",
+          "experience": 12,
+          "rating": 4.9
+        },
+        {
+          "id": 102,
+          "name": "Dr. Kiran Kumar",
+          "department": "General Medicine",
+          "specialization": "Internal Medicine",
+          "shift": "Evening",
+          "onCall": false,
+          "credentials": "CERT-GM-2109",
+          "experience": 9,
+          "rating": 4.6
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Apollo Emergency Center",
+      "location": "Benz Circle, Vijayawada",
+      "status": "Pending",
+      "verified": false,
+      "doctors": [
+        {
+          "id": 103,
+          "name": "Dr. Meera Sharma",
+          "department": "Orthopedics",
+          "specialization": "Joint Reconstruction",
+          "shift": "Night",
+          "onCall": true,
+          "credentials": "PENDING-UPLOAD",
+          "experience": 15,
+          "rating": 4.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sunrise Multi Speciality",
+      "location": "Moghalrajpuram, Vijayawada",
+      "status": "Active",
+      "verified": true,
+      "doctors": []
+    },
+    {
+      "id": 4,
+      "name": "Nexus Heart Institute",
+      "location": "Guntur Highway, Vijayawada",
+      "status": "Active",
+      "verified": true,
+      "doctors": []
+    },
+    {
+      "id": 5,
+      "name": "Green Valley Clinic",
+      "location": "Patamata, Vijayawada",
+      "status": "Active",
+      "verified": true,
+      "doctors": []
+    },
+    {
+      "id": 6,
+      "name": "Blue Line Medical Center",
+      "location": "Poranki, Vijayawada",
+      "status": "Pending",
+      "verified": false,
+      "doctors": []
+    }
+  ],
+  "doctors": [
+    { "id": 101, "hospitalId": 1, "name": "Dr. Ananya Rao", "department": "Cardiology", "specialization": "Interventional Cardiology", "shift": "Morning", "onCall": true, "credentials": "LICENSE-CRD-4421", "experience": 12, "rating": 4.9 },
+    { "id": 102, "hospitalId": 1, "name": "Dr. Kiran Kumar", "department": "General Medicine", "specialization": "Internal Medicine", "shift": "Evening", "onCall": false, "credentials": "CERT-GM-2109", "experience": 9, "rating": 4.6 },
+    { "id": 103, "hospitalId": 2, "name": "Dr. Meera Sharma", "department": "Orthopedics", "specialization": "Joint Reconstruction", "shift": "Night", "onCall": true, "credentials": "PENDING-UPLOAD", "experience": 15, "rating": 4.8 },
+    { "id": 104, "hospitalId": 3, "name": "Dr. Suresh Babu", "department": "Pediatrics", "specialization": "Neonatal Care", "shift": "Morning", "onCall": false, "credentials": "PED-7781", "experience": 11, "rating": 4.7 },
+    { "id": 105, "hospitalId": 4, "name": "Dr. Lakshmi Priya", "department": "Neurology", "specialization": "Stroke Care", "shift": "Evening", "onCall": true, "credentials": "NEU-4412", "experience": 13, "rating": 4.8 },
+    { "id": 106, "hospitalId": 5, "name": "Dr. Harish Naidu", "department": "General Medicine", "specialization": "Family Medicine", "shift": "Morning", "onCall": false, "credentials": "GM-2210", "experience": 8, "rating": 4.4 },
+    { "id": 107, "hospitalId": 5, "name": "Dr. Kavya Reddy", "department": "Cardiology", "specialization": "Non-invasive Cardiology", "shift": "Night", "onCall": true, "credentials": "CARD-3307", "experience": 10, "rating": 4.6 },
+    { "id": 108, "hospitalId": 6, "name": "Dr. Imran Khan", "department": "Orthopedics", "specialization": "Sports Injury", "shift": "Evening", "onCall": false, "credentials": "ORTHO-5081", "experience": 7, "rating": 4.3 },
+    { "id": 109, "hospitalId": 4, "name": "Dr. Nandini Rao", "department": "Pediatrics", "specialization": "Child Wellness", "shift": "Morning", "onCall": true, "credentials": "PED-1190", "experience": 6, "rating": 4.5 },
+    { "id": 110, "hospitalId": 3, "name": "Dr. Manikanta", "department": "General Medicine", "specialization": "Internal Medicine", "shift": "Night", "onCall": false, "credentials": "GM-7712", "experience": 14, "rating": 4.2 },
+    { "id": 111, "hospitalId": 2, "name": "Dr. Rupa Sree", "department": "Neurology", "specialization": "Epilepsy Care", "shift": "Morning", "onCall": true, "credentials": "NEU-0099", "experience": 12, "rating": 4.9 },
+    { "id": 112, "hospitalId": 6, "name": "Dr. Vijay Chandra", "department": "Cardiology", "specialization": "Emergency Cardiac Care", "shift": "Night", "onCall": true, "credentials": "CARD-9061", "experience": 16, "rating": 4.7 }
+  ],
+  "users": [
+    { "id": 1, "name": "Asha R", "role": "patient", "status": "active" },
+    { "id": 2, "name": "Ravi K", "role": "patient", "status": "blocked" },
+    { "id": 3, "name": "Priya S", "role": "hospital_admin", "status": "active" },
+    { "id": 4, "name": "Sameer T", "role": "patient", "status": "active" },
+    { "id": 5, "name": "Madhuri P", "role": "patient", "status": "active" },
+    { "id": 6, "name": "Rahul M", "role": "patient", "status": "active" },
+    { "id": 7, "name": "Divya N", "role": "patient", "status": "blocked" },
+    { "id": 8, "name": "Anil D", "role": "admin", "status": "active" },
+    { "id": 9, "name": "Kavitha G", "role": "patient", "status": "active" },
+    { "id": 10, "name": "Imran S", "role": "hospital_admin", "status": "active" }
+  ],
+  "patients": [
+    { "id": 1, "name": "Aarav Patel", "age": 34, "gender": "Male", "bloodGroup": "A+", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-01" },
+    { "id": 2, "name": "Aanya Sharma", "age": 28, "gender": "Female", "bloodGroup": "B+", "city": "Guntur", "status": "stable", "lastVisit": "2026-05-28" },
+    { "id": 3, "name": "Arjun Reddy", "age": 41, "gender": "Male", "bloodGroup": "O+", "city": "Vijayawada", "status": "critical", "lastVisit": "2026-06-10" },
+    { "id": 4, "name": "Bhavana Rao", "age": 37, "gender": "Female", "bloodGroup": "AB+", "city": "Eluru", "status": "recovering", "lastVisit": "2026-06-08" },
+    { "id": 5, "name": "Charan Kumar", "age": 22, "gender": "Male", "bloodGroup": "A-", "city": "Tenali", "status": "stable", "lastVisit": "2026-06-02" },
+    { "id": 6, "name": "Deepika Jain", "age": 31, "gender": "Female", "bloodGroup": "B-", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-05-30" },
+    { "id": 7, "name": "Eshwar Naik", "age": 45, "gender": "Male", "bloodGroup": "O+", "city": "Gudivada", "status": "critical", "lastVisit": "2026-06-11" },
+    { "id": 8, "name": "Farah Khan", "age": 26, "gender": "Female", "bloodGroup": "A+", "city": "Nuzvid", "status": "stable", "lastVisit": "2026-06-03" },
+    { "id": 9, "name": "Gowtham R", "age": 39, "gender": "Male", "bloodGroup": "B+", "city": "Mangalagiri", "status": "recovering", "lastVisit": "2026-06-09" },
+    { "id": 10, "name": "Hema Latha", "age": 52, "gender": "Female", "bloodGroup": "AB-", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-05-25" },
+    { "id": 11, "name": "Ibrahim Ali", "age": 33, "gender": "Male", "bloodGroup": "O-", "city": "Guntur", "status": "stable", "lastVisit": "2026-06-01" },
+    { "id": 12, "name": "Jahnavi P", "age": 27, "gender": "Female", "bloodGroup": "A+", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-04" },
+    { "id": 13, "name": "Karthik S", "age": 36, "gender": "Male", "bloodGroup": "B+", "city": "Tenali", "status": "stable", "lastVisit": "2026-06-05" },
+    { "id": 14, "name": "Lavanya M", "age": 24, "gender": "Female", "bloodGroup": "O+", "city": "Eluru", "status": "stable", "lastVisit": "2026-05-27" },
+    { "id": 15, "name": "Mohan V", "age": 48, "gender": "Male", "bloodGroup": "A-", "city": "Vijayawada", "status": "critical", "lastVisit": "2026-06-12" },
+    { "id": 16, "name": "Niharika D", "age": 29, "gender": "Female", "bloodGroup": "AB+", "city": "Guntur", "status": "stable", "lastVisit": "2026-06-01" },
+    { "id": 17, "name": "Ojas Patel", "age": 40, "gender": "Male", "bloodGroup": "B-", "city": "Mangalagiri", "status": "recovering", "lastVisit": "2026-06-06" },
+    { "id": 18, "name": "Pooja S", "age": 21, "gender": "Female", "bloodGroup": "O+", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-07" },
+    { "id": 19, "name": "Quamar Khan", "age": 38, "gender": "Male", "bloodGroup": "A+", "city": "Gudivada", "status": "stable", "lastVisit": "2026-05-29" },
+    { "id": 20, "name": "Radhika R", "age": 32, "gender": "Female", "bloodGroup": "B+", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-08" },
+    { "id": 21, "name": "Sandeep B", "age": 44, "gender": "Male", "bloodGroup": "O-", "city": "Eluru", "status": "critical", "lastVisit": "2026-06-13" },
+    { "id": 22, "name": "Tanvi K", "age": 25, "gender": "Female", "bloodGroup": "A+", "city": "Guntur", "status": "stable", "lastVisit": "2026-06-02" },
+    { "id": 23, "name": "Uday S", "age": 35, "gender": "Male", "bloodGroup": "AB+", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-05" },
+    { "id": 24, "name": "Vasavi M", "age": 30, "gender": "Female", "bloodGroup": "B-", "city": "Tenali", "status": "recovering", "lastVisit": "2026-05-31" },
+    { "id": 25, "name": "Waseem A", "age": 42, "gender": "Male", "bloodGroup": "O+", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-04" },
+    { "id": 26, "name": "Xena P", "age": 27, "gender": "Female", "bloodGroup": "A-", "city": "Gudivada", "status": "stable", "lastVisit": "2026-06-03" },
+    { "id": 27, "name": "Yash R", "age": 46, "gender": "Male", "bloodGroup": "B+", "city": "Vijayawada", "status": "critical", "lastVisit": "2026-06-14" },
+    { "id": 28, "name": "Zara S", "age": 23, "gender": "Female", "bloodGroup": "AB-", "city": "Guntur", "status": "stable", "lastVisit": "2026-06-01" },
+    { "id": 29, "name": "Akhil V", "age": 31, "gender": "Male", "bloodGroup": "O+", "city": "Mangalagiri", "status": "stable", "lastVisit": "2026-05-30" },
+    { "id": 30, "name": "Bindu L", "age": 38, "gender": "Female", "bloodGroup": "A+", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-07" },
+    { "id": 31, "name": "Chaitanya G", "age": 29, "gender": "Male", "bloodGroup": "B-", "city": "Eluru", "status": "stable", "lastVisit": "2026-06-02" },
+    { "id": 32, "name": "Dhanvi K", "age": 26, "gender": "Female", "bloodGroup": "O-", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-04" },
+    { "id": 33, "name": "Eswar P", "age": 50, "gender": "Male", "bloodGroup": "AB+", "city": "Guntur", "status": "critical", "lastVisit": "2026-06-15" },
+    { "id": 34, "name": "Farida N", "age": 33, "gender": "Female", "bloodGroup": "A-", "city": "Tenali", "status": "stable", "lastVisit": "2026-05-28" },
+    { "id": 35, "name": "Ganesh R", "age": 37, "gender": "Male", "bloodGroup": "B+", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-08" },
+    { "id": 36, "name": "Harini S", "age": 24, "gender": "Female", "bloodGroup": "O+", "city": "Mangalagiri", "status": "stable", "lastVisit": "2026-06-05" },
+    { "id": 37, "name": "Iqbal A", "age": 41, "gender": "Male", "bloodGroup": "A+", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-06" },
+    { "id": 38, "name": "Jyothi M", "age": 28, "gender": "Female", "bloodGroup": "B-", "city": "Gudivada", "status": "recovering", "lastVisit": "2026-06-03" },
+    { "id": 39, "name": "Kalyan D", "age": 45, "gender": "Male", "bloodGroup": "O-", "city": "Vijayawada", "status": "critical", "lastVisit": "2026-06-16" },
+    { "id": 40, "name": "Laila H", "age": 22, "gender": "Female", "bloodGroup": "AB+", "city": "Guntur", "status": "stable", "lastVisit": "2026-05-27" },
+    { "id": 41, "name": "Manoj K", "age": 39, "gender": "Male", "bloodGroup": "A+", "city": "Eluru", "status": "stable", "lastVisit": "2026-06-06" },
+    { "id": 42, "name": "Narmada P", "age": 34, "gender": "Female", "bloodGroup": "B+", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-09" },
+    { "id": 43, "name": "Omkar R", "age": 47, "gender": "Male", "bloodGroup": "O+", "city": "Mangalagiri", "status": "critical", "lastVisit": "2026-06-17" },
+    { "id": 44, "name": "Pranavi S", "age": 20, "gender": "Female", "bloodGroup": "A-", "city": "Vijayawada", "status": "stable", "lastVisit": "2026-06-01" },
+    { "id": 45, "name": "Qadir M", "age": 36, "gender": "Male", "bloodGroup": "B+", "city": "Gudivada", "status": "stable", "lastVisit": "2026-06-07" },
+    { "id": 46, "name": "Rupa S", "age": 30, "gender": "Female", "bloodGroup": "O-", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-08" },
+    { "id": 47, "name": "Sanjay V", "age": 43, "gender": "Male", "bloodGroup": "AB-", "city": "Guntur", "status": "critical", "lastVisit": "2026-06-13" },
+    { "id": 48, "name": "Tara J", "age": 27, "gender": "Female", "bloodGroup": "A+", "city": "Tenali", "status": "stable", "lastVisit": "2026-06-02" },
+    { "id": 49, "name": "Umesh N", "age": 52, "gender": "Male", "bloodGroup": "B-", "city": "Vijayawada", "status": "recovering", "lastVisit": "2026-06-10" },
+    { "id": 50, "name": "Veda K", "age": 25, "gender": "Female", "bloodGroup": "O+", "city": "Eluru", "status": "stable", "lastVisit": "2026-06-04" }
+  ],
+  "sos": [
+    { "id": 1, "patient": "Akhil", "type": "Cardiac", "status": "pending", "hospital": "City Care Hospital" },
+    { "id": 2, "patient": "Maya", "type": "Accident", "status": "resolved", "hospital": "Apollo Emergency Center" },
+    { "id": 3, "patient": "Noah", "type": "Breathing", "status": "pending", "hospital": "Sunrise Multi Speciality" },
+    { "id": 4, "patient": "Ritu", "type": "Unconscious", "status": "pending", "hospital": "Nexus Heart Institute" },
+    { "id": 5, "patient": "Ajay", "type": "Cardiac", "status": "resolved", "hospital": "Green Valley Clinic" },
+    { "id": 6, "patient": "Keerthi", "type": "Breathing", "status": "pending", "hospital": "Blue Line Medical Center" },
+    { "id": 7, "patient": "Sagar", "type": "Accident", "status": "pending", "hospital": "City Care Hospital" },
+    { "id": 8, "patient": "Anvika", "type": "Cardiac", "status": "resolved", "hospital": "Apollo Emergency Center" }
+  ]
+}

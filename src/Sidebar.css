@@ -1,0 +1,63 @@
+.sidebar {
+  width: 280px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #081120 0%, #0f172a 100%);
+  color: #cbd5e1;
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  border-right: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.brand h2 {
+  font-size: 20px;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.brand-icon {
+  font-size: 22px;
+  color: #5eead4;
+}
+
+.sidebar nav {
+  flex: 1;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 13px 14px;
+  border-radius: 14px;
+  margin: 6px 0;
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.sidebar nav a:hover {
+  background: rgba(148, 163, 184, 0.1);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+.icon {
+  font-size: 18px;
+}
+
+.yicon {
+  color: #facc15;
+}
